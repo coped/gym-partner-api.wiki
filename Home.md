@@ -11,7 +11,7 @@ If you'd like to play around with this application locally on your machine, foll
 2. Navigate into the app's root directory and install the necessary dependencies using `bundle install`.
 3. Run the app locally on your machine using `rails server`.
 
-Congrats! You now have the Gym Partner api running locally on your machine.
+Congrats! You now have the Gym Partner API running locally on your machine.
 
 ### Running the testing suite
 This application features a suite of unit and integration tests using the Minitest framework to define expected behaviors, prevent code regressions, and maintain programming confidence when making changes. 
