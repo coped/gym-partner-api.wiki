@@ -19,4 +19,7 @@ This application features a suite of unit and integration tests using the Minite
 To run this suite, navigate to the project's root directory and run `rails test`.
 
 ### Contributions
-I don't have a formalized set of procedures for open-source contributions to this project. If you'd like to make a contribution, open a pull request with a good explanation of your changes, and we can have a discussion from there.
+I don't have a formalized set of procedures for open-source contributions to this project. If you'd like to make a contribution, open an issue or a pull request with a good explanation of your changes, and we can have a discussion from there.
+
+### Contact and support
+If you have any questions or concerns, feel free to send me an email at **dennisaaroncope@gmail.com**
