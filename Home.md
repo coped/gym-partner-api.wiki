@@ -1,3 +1,22 @@
-Welcome to the gym-partner-api wiki!
+# Gym Partner API Wiki
 
-Documentation for this project is soon to come.
+### About
+This is the back-end application for the larger Gym Partner project. Its purpose is to receive data served to it by the Gym Partner web and mobile interfaces, properly handle it, and return whatever data is necessary back to the client.
+
+More specifically, this is a JSON API built with Rails 6.0.2, configured for the PostgreSQL database, and is currently hosted on Heroku.
+
+### Setting up locally
+If you'd like to play around with this application locally on your machine, follow these steps (these steps assume you already have Git, Ruby, and Rails installed):
+1. Navigate to your desired directory and clone this repository using the command `git clone git@github.com:coped/gym-partner-api.git`.
+2. Navigate into the app's root directory and install the necessary dependencies using `bundle install`.
+3. Run the app locally on your machine using `rails server`.
+
+Congrats! You now have the Gym Partner api running locally on your machine.
+
+### Running the testing suite
+This application features a suite of unit and integration tests using the Minitest framework to define expected behaviors, prevent code regressions, and maintain programming confidence when making changes. 
+
+To run this suite, navigate to the project's root directory and run `rails test`.
+
+### Contributions
+I don't have a formalized set of procedures for open-source contributions to this project. If you'd like to make a contribution, open a pull request with a good explanation of your changes, and we can have a discussion from there.
