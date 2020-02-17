@@ -3,7 +3,7 @@
 ### About
 This is the back-end application for the larger Gym Partner project. Its purpose is to receive data served to it by the Gym Partner web and mobile interfaces, properly handle it, and return whatever data is necessary back to the client.
 
-More specifically, this is a RESTful JSON API built with Rails 6.0.2, configured for the PostgreSQL database, and is currently hosted on Heroku.
+More specifically, this is a JSON API built with Rails 6.0.2. It's configured to use the PostgreSQL database, and is currently hosted on Heroku.
 
 ### Setting up locally
 If you'd like to play around with this application locally on your machine, follow these steps (these steps assume you already have Git, Ruby, and Rails installed):
@@ -17,7 +17,7 @@ You can play with the various endpoints at `http://localhost:3000` using cURL. F
 ```bash
 $ curl -G http://localhost:3000/api/v1/users
 
-[{"id":1,"name":"Miss Willa Herman","email":"tilliesimonis@bradtke.co","password_digest" ...
+[{"id":1,"name":"Miss Willa Herman","email":"tilliesimonis@bradtke.co",...
 ```
 ### Running the testing suite
 This application features a suite of unit and integration tests using the Minitest framework to define expected behaviors, prevent code regressions, and maintain programming confidence when making changes. 
