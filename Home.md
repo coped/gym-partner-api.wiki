@@ -5,6 +5,8 @@ This is the back-end application for the larger Gym Partner project. Its purpose
 
 More specifically, this is a JSON API built with Rails 6.0.2 and Ruby 2.6.5. It's configured to use the PostgreSQL database, and is currently hosted on Heroku.
 
+Source code for the Gym Partner web client can be found in the [gym-partner-web-client repository](https://github.com/coped/gym-partner-web-client).
+
 ### Setting up locally
 If you'd like to play around with this application locally on your machine, follow these steps (these steps assume you already have Git, Ruby, and Rails installed):
 1. Navigate to your desired directory and clone this repository using the command `git clone git@github.com:coped/gym-partner-api.git`.
