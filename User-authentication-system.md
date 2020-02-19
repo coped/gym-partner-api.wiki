@@ -6,7 +6,15 @@ The Gym Partner API uses a [JWT (JSON web token)](https://en.wikipedia.org/wiki/
 2. Web client sends credentials to API.
 3. API authenticates the user and returns JSON data with JWT to client.
 4. JWT is stored in user's local storage.
-4. JWT is provided to API with each request to maintain user authentication.
+4. JWT is provided to API within the [Authorization header](https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Authorization) of each request as a bearer token to maintain user authentication.
 
 ### More details...
 
+JWT authentication in this app is implemented using the [jwt ruby gem](https://rubygems.org/gems/jwt/versions/1.5.4), which provides methods to encode and decode a given JWT payload / token. For example:
+```ruby
+JWT.encode(payload, ENV['SECRET_KEY'])
+# => "eyJhbGciOiJIUzI1NiJ9.eyJtZXNzYWdlIjoiaGVsbG8ifQ.QdnuQGUXjCW5NpUuuRrSH24fcoh_s7sa0k3x0JHvkvE
+
+JWT.decode(token, ENV['SECRET_KEY'], true, algorithm: "HS256")
+# => [{"message"=>"hello"}, {"alg"=>"HS256"}]
+```
