@@ -13,7 +13,7 @@ If you'd like to play around with this application locally on your machine, foll
 
 Congrats! You now have the Gym Partner API running locally on your machine. 
 
-You can play with the various endpoints at `http://localhost:3000` using cURL. For example:
+From there, you can play with the various endpoints at `http://localhost:3000` using cURL. For example:
 ```bash
 $ curl -G http://localhost:3000/api/v1/users
 
