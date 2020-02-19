@@ -1,5 +1,6 @@
 ### Description
-The Gym Partner API uses a [JWT (JSON web token)](https://en.wikipedia.org/wiki/JSON_Web_Token) based system to authenticate users. The reason this token based system was used, as opposed to the more traditional cookie based authentication system, was to allow easier mobile app integration (which is still in the works), and to fall in line with the app's overall structure as a JSON API.
+The Gym Partner API uses a [JWT (JSON web token)](https://en.wikipedia.org/wiki/JSON_Web_Token) based system to authenticate users. The reason this token based system is used, as opposed to the more traditional cookie based authentication system, is to allow easier mobile app integration (which is still in the works), and to fall in line with the app's overall structure as a JSON API.
+
 ### Basic procedure
 
 1. User provides correct credentials to web client.
