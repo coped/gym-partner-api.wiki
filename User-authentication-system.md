@@ -5,7 +5,7 @@ The Gym Partner API uses a [JWT (JSON web token)](https://en.wikipedia.org/wiki/
 
 1. User provides credentials to web client.
 2. Web client sends credentials to API.
-3. API returns an error message if provided credentials are incorrect. Otherwise, API authenticates the user and returns JSON data with JWT to client.
+3. If provided credentials are incorrect, API returns an error message. Otherwise, API authenticates the user and returns JSON data with JWT to client.
 4. JWT is stored in user's local storage.
 4. JWT is provided to API within the [Authorization header](https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Authorization) of each request as a bearer token to maintain user authentication.
 
