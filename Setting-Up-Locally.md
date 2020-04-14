@@ -1,5 +1,5 @@
 ### Setting up locally
-If you'd like to play around with this application locally on your machine, follow these steps (these steps assume you already have [Git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git), [Ruby](https://www.ruby-lang.org/en/downloads/), and [Rails](https://rubyonrails.org/) installed):
+If you'd like to play around with this application locally on your machine, follow these steps (these steps assume you already have [Git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git), [Ruby](https://www.ruby-lang.org/en/downloads/), and [Rails](https://rubyonrails.org/) installed, and are using linux):
 1. Navigate to your desired directory and clone this repository using the command `git clone git@github.com:coped/gym-partner-api.git`.
 2. Navigate into the app's root directory and install the necessary dependencies using `bundle install`.
 3. Run the app locally on your machine using `rails server -p 3000`.
