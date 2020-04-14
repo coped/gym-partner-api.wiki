@@ -1,4 +1,3 @@
-## Endpoints
 As of [commit da2e3cd](https://github.com/coped/gym-partner-api/tree/da2e3cde5a742a1f9156271bf51fb12af145db12), the Gym Partner API has these endpoints exposed in production:
 
 ### Public endpoints:
