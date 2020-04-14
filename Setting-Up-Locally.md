@@ -20,30 +20,30 @@ As of [commit da2e3cd](https://github.com/coped/gym-partner-api/tree/da2e3cde5a7
 #### Authorization
 | HTTP   | Endpoint | Description |
 |:------:|----------|-------------|
-| POST   | https://gympartner.app/api/v1/login  | Logging in |
-| DELETE | https://gympartner.app/api/v1/logout | Logging out |
+| POST   | https://gympartner.herokuapp.com/api/v1/login  | Logging in |
+| DELETE | https://gympartner.herokuapp.com/api/v1/logout | Logging out |
 
 #### Users
 | HTTP   | Endpoint | Description |
 |:------:|----------|-------------|
-| POST   | https://gympartner.app/api/v1/users | Creates a new user |
+| POST   | https://gympartner.herokuapp.com/api/v1/users | Creates a new user |
 ---
 
 ### Private endpoints (requires authorization):
 #### Users
 | HTTP   | Endpoint | Description |
 |:------:|----------|-------------|
-| GET    | https://gympartner.app/api/v1/users/:id | Show a specific user |
-| PATCH  | https://gympartner.app/api/v1/users/:id | Update user attributes |
-| DELETE | https://gympartner.app/api/v1/users/:id | Delete a user |    
+| GET    | https://gympartner.herokuapp.com/api/v1/users/:id | Show a specific user |
+| PATCH  | https://gympartner.herokuapp.com/api/v1/users/:id | Update user attributes |
+| DELETE | https://gympartner.herokuapp.com/api/v1/users/:id | Delete a user |    
 
 #### Workouts
 | HTTP   | Endpoint | Description |
 |:------:|----------|-------------|
-| POST   | https://gympartner.app/api/v1/workouts     | Creates a new workout |
-| GET    | https://gympartner.app/api/v1/workouts/:id | Show a specific workout |
-| PATCH  | https://gympartner.app/api/v1/workouts/:id | Update workout attributes |
-| DELETE | https://gympartner.app/api/v1/workouts/:id | Delete a workout |    
+| POST   | https://gympartner.herokuapp.com/api/v1/workouts     | Creates a new workout |
+| GET    | https://gympartner.herokuapp.com/api/v1/workouts/:id | Show a specific workout |
+| PATCH  | https://gympartner.herokuapp.com/api/v1/workouts/:id | Update workout attributes |
+| DELETE | https://gympartner.herokuapp.com/api/v1/workouts/:id | Delete a workout |    
 
 If you want to play around with these endpoints, you can use tools such as [Postman](https://www.postman.com/), or cURL from the command-line:
 ```bash
