@@ -3,7 +3,7 @@
 ### About
 This is the JSON REST API that serves as a back-end for the Gym Partner project. This application is built with Rails 6.0.2 and Ruby 2.6.5, is currently configured to use the PostgreSQL database, and is currently hosted on Heroku at https://gympartner.herokuapp.com/.
 
-The main responsibility of this API is to provide a uniform interface for React and Android clients, so that they may access the resources involved in the overall Gym Partner project (user data, workout creation, etc.). This API does this by taking HTTP requests and other data served to it by web and mobile clients, properly handling it, and returning necessary data back to the clients in JSON format, like a conventional REST API.
+The main responsibility of this API is to provide a uniform interface for communication with React and Android clients, so that they may access the resources involved in the overall Gym Partner project (user data, workout creation, etc.). This API does this by taking HTTP requests and other data served to it by web and mobile clients, properly handling it, and returning necessary data back to the clients in JSON format, like a conventional REST API.
 
 The other two applications involved in the Gym Partner project can be found here:
 * [Gym Partner web-client repository](https://github.com/coped/gym-partner-web-client)
