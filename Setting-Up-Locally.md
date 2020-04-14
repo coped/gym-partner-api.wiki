@@ -45,6 +45,15 @@ As of [commit da2e3cd](https://github.com/coped/gym-partner-api/tree/da2e3cde5a7
 | PATCH  | https://gympartner.app/api/v1/workouts/:id | Update workout attributes |
 | DELETE | https://gympartner.app/api/v1/workouts/:id | Delete a workout |    
 
+If you want to play around with these endpoints, you can use tools such as [Postman](https://www.postman.com/), or cURL from the command-line:
+```bash
+curl --header "Content-Type: application/json" \
+  --request POST \
+  --data '{"login":{"email":"user@email.com","password":"foobar256"}}' \
+  https://gympartner.herokuapp.com/api/v1/login
+
+# {"status":"success","payload":{"user":{"id":1,"email":"user@email.com","name":"User"...
+```
 ## Running the testing suite
 This application features a suite of unit and integration tests using the Minitest framework to define expected behaviors, prevent code regressions, and maintain programming confidence when making changes. 
 
