@@ -1,33 +1,39 @@
-As of [commit da2e3cd](https://github.com/coped/gym-partner-api/tree/da2e3cde5a742a1f9156271bf51fb12af145db12), the Gym Partner API has these endpoints exposed in production:
+As of [commit a1c2b4b](https://github.com/coped/gym-partner-api/tree/a1c2b4b9804e6f87ffd06ad461d839b176f89039), the Gym Partner API has these endpoints exposed in production:
 
 ### Public endpoints:
 #### Authorization
 | HTTP   | Endpoint | Description |
 |:------:|----------|-------------|
-| POST   | https://gympartner.herokuapp.com/api/v1/login  | Logging in |
-| DELETE | https://gympartner.herokuapp.com/api/v1/logout | Logging out |
+| POST   | https://gympartner.herokuapp.com/api/v1/login.json  | Logging in |
+| DELETE | https://gympartner.herokuapp.com/api/v1/logout.json | Logging out |
 
 #### Users
 | HTTP   | Endpoint | Description |
 |:------:|----------|-------------|
-| POST   | https://gympartner.herokuapp.com/api/v1/users | Creates a new user |
+| POST   | https://gympartner.herokuapp.com/api/v1/users.json | Creates a new user |
+
+#### Exercises
+| HTTP   | Endpoint | Description |
+|:------:|----------|-------------|
+| GET    | https://gympartner.herokuapp.com/api/v1/exercises.json       | Show all exercises |
+| GET    | https://gympartner.herokuapp.com/api/v1/exercises/:name.json | Show a specific exercise |
 ---
 
 ### Private endpoints (requires authorization):
 #### Users
 | HTTP   | Endpoint | Description |
 |:------:|----------|-------------|
-| GET    | https://gympartner.herokuapp.com/api/v1/users/:id | Show a specific user |
-| PATCH  | https://gympartner.herokuapp.com/api/v1/users/:id | Update user attributes |
-| DELETE | https://gympartner.herokuapp.com/api/v1/users/:id | Delete a user |    
+| GET    | https://gympartner.herokuapp.com/api/v1/users/:id.json | Show a specific user |
+| PATCH  | https://gympartner.herokuapp.com/api/v1/users/:id.json | Update user attributes |
+| DELETE | https://gympartner.herokuapp.com/api/v1/users/:id.json | Delete a user |    
 
 #### Workouts
 | HTTP   | Endpoint | Description |
 |:------:|----------|-------------|
-| POST   | https://gympartner.herokuapp.com/api/v1/workouts     | Creates a new workout |
-| GET    | https://gympartner.herokuapp.com/api/v1/workouts/:id | Show a specific workout |
-| PATCH  | https://gympartner.herokuapp.com/api/v1/workouts/:id | Update workout attributes |
-| DELETE | https://gympartner.herokuapp.com/api/v1/workouts/:id | Delete a workout |    
+| POST   | https://gympartner.herokuapp.com/api/v1/workouts.json     | Creates a new workout |
+| GET    | https://gympartner.herokuapp.com/api/v1/workouts/:id.json | Show a specific workout |
+| PATCH  | https://gympartner.herokuapp.com/api/v1/workouts/:id.json | Update workout attributes |
+| DELETE | https://gympartner.herokuapp.com/api/v1/workouts/:id.json | Delete a workout |    
 
 If you want to play around with these endpoints, you can use tools such as [Postman](https://www.postman.com/), or cURL from the command-line:
 ```bash
