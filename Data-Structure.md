@@ -1,23 +1,3 @@
-**This wiki page is under construction. The information provided here is not yet complete.**
+As of [commit 67907f6](https://github.com/coped/gym-partner-api/commit/67907f64eed2c12cb30f57478013ddba7c7e8cad), the Gym Partner API has the following database structure:
 
-The following tables represent the current data structure for Gym Partner.
-
-
-| **users**       |            |
-| ---             | ---        |
-| primary key     | *integer*  |
-| name            | *string*   |
-| email           | *string*   | 
-| password_digest | *string*   |
-| timestamps      | *datetime* |
-
-*has many:*
-
-| **workouts**    |            |
-| ---             | ---        |
-| name            | *string*   |
-| email           | *string*   | 
-| password_digest | *string*   |
-| timestamps      | *datetime* |
-
-**To be continued:**
+![gym partner db structure](https://gympartner.s3-us-west-1.amazonaws.com/data-model.png)
